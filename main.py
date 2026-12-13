@@ -3,7 +3,7 @@ import os
 LINE = (
     "★★☆☆☆ 'Speak to the elder,' says my main quest, still unchanged. "
     "I haul 340 cheeses and 19 outfits past her door; next login, "
-    "they stay at the inn until we've had that conversation."
+    "I sit on her step and won't stand until we've had that conversation."
 )
 
 
